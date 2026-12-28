@@ -16,21 +16,21 @@ function render() {
     minus.disabled = stan.licznik === 0 ? true : false;
     zeruj.disabled = stan.licznik === 0 ? true : false;
 
-        
+
 }
 
 plus.addEventListener('click', (e) => {
-    stan.licznik = Math.min(MAX,stan.licznik + KROK);
+    stan.licznik = Math.min(MAX, stan.licznik + KROK);
     render()
 });
 
 minus.addEventListener('click', (e) => {
-    stan.licznik = Math.max(0,stan.licznik - KROK);
+    stan.licznik = Math.max(0, stan.licznik - KROK);
     render()
 });
 
 zeruj.addEventListener('click', (e) => {
-    stan.licznik = 0 
+    stan.licznik = 0
     render()
 });
 
