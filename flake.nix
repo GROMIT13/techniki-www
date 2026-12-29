@@ -17,6 +17,7 @@
         pnpm
         #LSP
         vscode-langservers-extracted
+        typescript-language-server
         #Formatter
         prettierd
       ];
