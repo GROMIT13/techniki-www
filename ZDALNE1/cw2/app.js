@@ -29,6 +29,8 @@ function render() {
     for (const p of widok) {
         const li = document.createElement('li');
 
+        //li.innerHTML = "<img src=x onerror=alert(1)>";
+
         const nazwa = document.createElement('strong');
         nazwa.textContent = p.nazwa;
 
